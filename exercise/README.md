@@ -9,6 +9,7 @@ Each task should show its **title** and **description**, along with buttons to *
 
   * Displays a heading: **Task Manager**
   * Holds an array of at least 3 tasks
+    
     Each task should have:
 
     * `id`
